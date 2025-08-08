@@ -1,0 +1,141 @@
+html {
+  font-size: 62.5%;
+}
+
+body {
+  font-family: Cambria;
+  font-size: 300;
+}
+
+.main_header {
+  width: 100vw;
+  height: 12rem;
+  background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), #0a183d;
+  /* Navbar layout */
+  /* Left side: brand + music icon */
+  /* Right side: navigation menu */
+}
+.main_header .navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 100%;
+  padding: 0 4rem;
+}
+.main_header .navbar-brand {
+  display: flex;
+  align-items: center;
+  color: #fff;
+}
+.main_header .navbar-brand .fas {
+  font-size: 4rem;
+  animation: music 1s linear infinite alternate;
+  margin-right: 1rem;
+}
+@keyframes music {
+  from {
+    transform: rotate(5deg);
+  }
+  to {
+    transform: rotate(-5deg);
+  }
+}
+.main_header .navbar-brand:hover, .main_header .navbar-brand:hover .fas {
+  color: #b71540;
+}
+.main_header .navbar-nav {
+  padding: 0;
+  margin: 0;
+  display: flex;
+  gap: 3rem;
+  align-items: center;
+}
+.main_header .navbar-nav .nav-item .nav-link {
+  font-size: 1.6rem;
+  color: #fff;
+  text-transform: uppercase;
+  transition: color 0.3s ease;
+}
+.main_header .navbar-nav .nav-item:last-child > .nav-link {
+  padding: 0;
+}
+.main_header .navbar-nav .nav-item:hover > .nav-link {
+  color: #b71540;
+}
+.main_header .navbar-nav .nav-item:hover .fas {
+  color: #b71540;
+}
+
+/* Global button style */
+.my_btn {
+  padding: 0.8rem 3.2rem;
+  background: #b71540;
+  line-height: 3rem;
+  font-size: 1.8rem;
+  font-weight: bold;
+  text-transform: capitalize;
+  color: #fff;
+  border: none;
+  box-shadow: 0px 8px 15px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease 0s;
+  cursor: pointer;
+  border-radius: 4.5rem;
+  outline: none;
+}
+.my_btn:hover {
+  background-color: #fff;
+  box-shadow: 0px 15px 20px rgba(255, 255, 157, 0.4);
+  color: #0a183d;
+  transform: translateY(-7px);
+}
+
+.header_hero {
+  width: 100%;
+  height: 80vh;
+  display: flex;
+  align-items: center;
+}
+.header_hero__text h2 {
+  color: #fff;
+  font-size: 5rem;
+  margin-bottom: 3rem;
+  line-height: 150%;
+  font-weight: 600;
+}
+.header_hero__text h2 span {
+  color: #b71540;
+  text-transform: capitalize;
+}
+.header_hero__text p {
+  color: #fff;
+  font-size: 1.6rem;
+  margin-bottom: 2rem;
+}
+.header_hero__text .header_text__btn a {
+  padding: 0.8rem 3.2rem;
+  background: #b71540;
+  line-height: 3rem;
+  font-size: 1.8rem;
+  font-weight: bold;
+  text-transform: capitalize;
+  color: #fff;
+  border: none;
+  box-shadow: 0px 8px 15px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease 0s;
+  cursor: pointer;
+  border-radius: 4.5rem;
+  outline: none;
+  background-color: #b71540;
+  padding: 1rem 2rem;
+  margin-right: 1rem;
+  text-decoration: none;
+  color: #fff;
+  border-radius: 5px;
+  text-transform: uppercase;
+}
+.header_hero .hero-image {
+  max-width: 100%;
+  height: auto;
+  width: 80%;
+  border-radius: 10px;
+}/*# sourceMappingURL=main.css.map */
